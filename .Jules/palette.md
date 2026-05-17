@@ -1,0 +1,3 @@
+## 2024-05-15 - Missing Localization and A11y on Icon Buttons in TopBar
+**Learning:** Icon-only buttons in the global navigation lacked proper accessible names (`aria-label`) in the primary language (Indonesian), native hover tooltips (`title`), and visible keyboard focus states (`focus-visible`). Additionally, the ligatures for material symbols were exposed to screen readers.
+**Action:** Always add localized `aria-label` and `title` to icon buttons, apply `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` for keyboard navigation, and hide the inner icon text using `aria-hidden="true"`.
