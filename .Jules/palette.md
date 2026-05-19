@@ -1,0 +1,3 @@
+## 2024-05-19 - Complete A11y Pattern for Material Icons
+**Learning:** Found an accessibility issue pattern where Material Icons rendered via `<span className="material-symbols-outlined">` without `aria-hidden="true"` can be mistakenly read aloud by screen readers as the literal icon name (e.g. reading "notifications" aloud). This happens particularly on interactive icon-only buttons.
+**Action:** Always ensure icon-only buttons include `aria-label`, `title` (for native tooltips), keyboard focus styles (`focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none`), and set `aria-hidden="true"` on the actual material icon element to create a fully accessible and pleasant keyboard + screen reader experience.
