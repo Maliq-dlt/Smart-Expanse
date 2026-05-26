@@ -1,0 +1,3 @@
+## 2024-05-26 - TopBar Accessibility Improvements
+**Learning:** Icon-only buttons (like Privacy toggle, Notifications, and Profile) in the TopBar lacked tooltips (`title`), explicit focus indicators (`focus-visible:ring`), and proper `aria-hidden` attributes on the internal icon spans, resulting in poor experiences for keyboard and screen-reader users, and ambiguous behavior for sighted mouse users.
+**Action:** Always ensure icon-only buttons include an `aria-label` or visible label, `title` attribute for native hover tooltips, robust focus states (e.g. `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none`), and `aria-hidden="true"` on raw icon elements (e.g. material-symbols-outlined spans) to prevent screen reader clutter.
