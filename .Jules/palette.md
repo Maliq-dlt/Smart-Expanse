@@ -1,0 +1,3 @@
+## 2026-05-30 - Icon Accessibility in Navigation Components
+**Learning:** Icon-only interactive elements in navigation (TopBar, MobileNav, Sidebar) frequently lack hover titles for mouse users and focus rings for keyboard users. Screen readers were also potentially reading the ligatures ('search', 'notifications') instead of the label. Adding `aria-hidden="true"` to the visual `span` elements while maintaining `aria-label` on the parent `button` is necessary to prevent double-reading.
+**Action:** Always verify that buttons containing only icons have `aria-label`, `title` (for mouse hover), `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` (for keyboard focus), and `aria-hidden="true"` on the icon element itself.
