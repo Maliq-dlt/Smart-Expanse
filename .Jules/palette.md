@@ -1,0 +1,3 @@
+## 2026-05-31 - [Icon Button Accessibility Pattern]
+**Learning:** Icon-only buttons using Google Material Symbols can cause screen readers to announce confusing visual text or miss context, and users lack visual tooltips on hover. Missing focus-visible styles also hinders keyboard navigation.
+**Action:** When implementing icon-only buttons in this application, ensure they have `aria-label` (for screen readers), `title` (for visual hover tooltips), explicit `focus-visible` styling (e.g., `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none`), and `aria-hidden="true"` applied to the inner icon span to prevent screen reader redundancy.
