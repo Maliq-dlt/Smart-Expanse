@@ -1,0 +1,3 @@
+## 2024-05-15 - [Add missing focus-visible and aria-hidden to icon-only buttons]
+**Learning:** Found multiple icon-only buttons lacking native hover tooltips (`title` attribute) and `focus-visible` styling, making them hard to use for keyboard-only users, and lacking `aria-hidden` on the inner visual `span` element, which could confuse screen readers.
+**Action:** Always include a descriptive `title` (matching `aria-label`) for icon-only buttons, add explicit `focus-visible` ring styling for keyboard users, and use `aria-hidden="true"` on the visual material-symbols-outlined spans to improve accessibility.
