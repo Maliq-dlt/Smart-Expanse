@@ -1,0 +1,3 @@
+## 2024-06-03 - Added accessibility attributes to icon buttons
+**Learning:** Found a recurring pattern where icon-only buttons in the application layout (TopBar, MobileNav) were missing native `title` attributes for tooltips, explicit focus outlines (`focus-visible`), and had screen-reader readable inner elements without `aria-hidden="true"`.
+**Action:** When adding or reviewing icon-only interactive elements in this app, ensure they include `aria-label`, `title`, explicit focus management (e.g., `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none`), and set `aria-hidden="true"` on the graphical element itself.
