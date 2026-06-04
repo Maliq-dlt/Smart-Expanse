@@ -1,0 +1,3 @@
+## 2024-06-04 - Native Tooltips and Hidden Icons on TopBar
+**Learning:** Found multiple icon-only buttons missing native hover tooltips (`title` attributes), leaving sighted desktop users without hints, while screen readers were unnecessarily announcing the textual content of decorative Material Icons (`aria-hidden="true"`). Added keyboard focus-visible rings safely via Tailwind.
+**Action:** Always ensure icon-only buttons have identical `aria-label` and `title` attributes. Automatically hide inner `<span className="material-symbols-outlined">` tags from screen readers to prevent redundant reading. Always add `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` to interactive elements.
