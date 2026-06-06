@@ -1,0 +1,3 @@
+## 2024-06-06 - Improve Accessibility for Icon-only Buttons
+**Learning:** Icon-only buttons relying purely on `aria-label` are inaccessible to sighted mouse users who hover over them expecting a tooltip, and visually prominent icons inside interactive elements can cause screen reader redundancy. Keyboard navigation also frequently gets overlooked for utility buttons.
+**Action:** Always include a native `title` attribute along with `aria-label` for icon-only buttons, ensure icons inside interactive elements are hidden with `aria-hidden="true"`, and consistently provide `focus-visible:ring-2` styling for keyboard accessibility.
