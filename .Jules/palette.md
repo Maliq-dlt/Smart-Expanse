@@ -1,0 +1,3 @@
+## 2024-06-07 - Icon-Only Button Accessibility Pattern
+**Learning:** Found a common accessibility pattern in this Next.js app where icon-only buttons had `aria-label` but lacked `title` attributes (for mouse users) and `aria-hidden="true"` on the visual icons themselves (to prevent screen reader duplication). They also lacked clear focus states for keyboard navigation.
+**Action:** Ensure that anytime an icon-only button is created or modified, it includes a `title` matching the `aria-label`, `aria-hidden="true"` on the inner icon, and `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` for keyboard navigation.
