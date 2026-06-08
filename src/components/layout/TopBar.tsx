@@ -39,9 +39,11 @@ export default function TopBar() {
       <button
         onClick={() => window.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', metaKey: true }))}
         className="flex-1 max-w-[200px] mx-2 flex items-center justify-between bg-[var(--color-surface-container)] hover:bg-[var(--color-surface-variant)]/50 text-[var(--color-on-surface-variant)] px-3 py-1.5 rounded-full border border-[var(--color-surface-variant)]/30 transition-colors"
+        aria-label="Search"
+        title="Search"
       >
         <div className="flex items-center gap-1.5">
-          <span className="material-symbols-outlined text-[16px]">search</span>
+          <span className="material-symbols-outlined text-[16px]" aria-hidden="true">search</span>
           <span className="text-xs font-medium">Search</span>
         </div>
         <span className="text-[10px] font-bold font-mono bg-[var(--color-surface-lowest)] px-1.5 py-0.5 rounded text-[var(--color-outline)] border border-[var(--color-outline)]/20">⌘K</span>
@@ -52,22 +54,25 @@ export default function TopBar() {
           onClick={togglePrivacyMode}
           className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label={isPrivacyMode ? "Show Balance" : "Hide Balance"}
+          title={isPrivacyMode ? "Show Balance" : "Hide Balance"}
         >
-          <span className="material-symbols-outlined text-[20px]">
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
             {isPrivacyMode ? 'visibility_off' : 'visibility'}
           </span>
         </button>
         <button
           className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label="Notifications"
+          title="Notifications"
         >
-          <span className="material-symbols-outlined text-[20px]">notifications</span>
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
         </button>
         <button
           className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label="Profile"
+          title="Profile"
         >
-          <span className="material-symbols-outlined text-[20px]">account_circle</span>
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">account_circle</span>
         </button>
       </div>
     </motion.header>
