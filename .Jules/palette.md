@@ -1,0 +1,3 @@
+## 2024-05-19 - TopBar Accessibility
+**Learning:** Icon-only buttons using Google Material Symbols often lack proper tooltip labels (via `title` attribute) and visual focus states, causing degraded experience for sighted keyboard users and mouse users. Also, the inner font-icons need `aria-hidden="true"` so screen readers don't misinterpret the visual symbol content.
+**Action:** Applied `title` (matching `aria-label`), `focus-visible` outline styles, and `aria-hidden="true"` to TopBar icon buttons (Privacy, Notifications, Profile). This pattern should be standard for all Material Symbol icon-only buttons.
