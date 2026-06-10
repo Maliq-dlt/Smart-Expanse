@@ -1,0 +1,3 @@
+## 2024-06-10 - Accessible Icon Buttons in Layout Components
+**Learning:** For fully accessible icon-only buttons, especially in global layout components like `TopBar.tsx`, it's necessary to provide both `aria-label` (for screen readers) and `title` (for native hover tooltips). Additionally, inner icon elements (e.g., `material-symbols-outlined`) must have `aria-hidden="true"` so screen readers don't read the visual icon text unnecessarily.
+**Action:** Always ensure icon-only buttons include `aria-label`, `title`, and `focus-visible` styling, and apply `aria-hidden="true"` to the nested icon span.
