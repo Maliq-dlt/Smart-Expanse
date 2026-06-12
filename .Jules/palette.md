@@ -1,0 +1,3 @@
+## 2024-06-12 - Icon-only buttons lacking comprehensive accessibility
+**Learning:** Global navigation components containing icon-only buttons often miss keyboard `focus-visible` styles, descriptive `title` attributes matching `aria-label`s, and `aria-hidden="true"` on inner visual icons (like Material Symbols). This creates a sub-optimal experience for both keyboard users (lack of focus tracking) and screen reader users (redundant or confusing announcements of the raw visual icon name instead of the action).
+**Action:** Ensure all future interactive icon-only elements have robust accessibility: apply `focus-visible:ring-2`, add tooltips (`title`), and explicitly hide non-semantic graphical elements from screen readers (`aria-hidden="true"`).
