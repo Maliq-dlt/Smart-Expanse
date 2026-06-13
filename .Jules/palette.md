@@ -1,0 +1,3 @@
+## 2024-06-13 - Icon-only Buttons using Material Symbols Need Dual Labelling and Hidden Ligatures
+**Learning:** Icon-only buttons using font ligatures (Material Symbols) require `aria-hidden="true"` on the icon itself to prevent screen reader garbling (otherwise screen readers may attempt to read the ligature string, e.g. "account circle"). Concurrently, a `title` attribute matching the `aria-label` on the parent button provides native tooltips for sighted users.
+**Action:** Always pair `aria-label` and `title` on icon-only buttons, and hide the font icon element from assistive tech (`aria-hidden="true"`). Also ensure robust keyboard accessibility styling (`focus-visible`).
