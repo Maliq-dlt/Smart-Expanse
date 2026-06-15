@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility Pattern for Icon-Only Buttons
+**Learning:** Found that material-symbols-outlined icons need `aria-hidden="true"` so screen readers do not read the visual identifier string (e.g., "visibility_off" or "add"), and the interactive parent element needs an accessible name (like `aria-label`) paired with `title` for visual users on mouse hover, as well as explicit `focus-visible` styling for keyboard navigation.
+**Action:** Always apply `title`, `aria-label`, `focus-visible:ring-2 outline-none` to the button wrapper, and `aria-hidden="true"` to the inner icon element when using material-symbols-outlined for icon-only buttons.

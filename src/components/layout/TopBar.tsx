@@ -1,12 +1,10 @@
 'use client';
 
-import { useModal } from '@/contexts/ModalContext';
 import { useFinanceStore } from '@/store/useFinanceStore';
 import { motion, useScroll, useMotionValueEvent, useTransform } from 'framer-motion';
 import { useState } from 'react';
 
 export default function TopBar() {
-  const { openTransactionModal } = useModal();
   const { scrollY } = useScroll();
   const [isScrolled, setIsScrolled] = useState(false);
   const { isPrivacyMode, togglePrivacyMode } = useFinanceStore();
@@ -50,24 +48,27 @@ export default function TopBar() {
       <div className="flex items-center space-x-1">
         <button
           onClick={togglePrivacyMode}
-          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
+          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label={isPrivacyMode ? "Show Balance" : "Hide Balance"}
+          title={isPrivacyMode ? "Show Balance" : "Hide Balance"}
         >
-          <span className="material-symbols-outlined text-[20px]">
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
             {isPrivacyMode ? 'visibility_off' : 'visibility'}
           </span>
         </button>
         <button
-          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
+          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label="Notifications"
+          title="Notifications"
         >
-          <span className="material-symbols-outlined text-[20px]">notifications</span>
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
         </button>
         <button
-          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 transition-colors rounded-full p-2 flex items-center justify-center"
+          className="text-[var(--color-on-surface-variant)] hover:bg-[var(--color-surface-variant)]/50 focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none transition-colors rounded-full p-2 flex items-center justify-center"
           aria-label="Profile"
+          title="Profile"
         >
-          <span className="material-symbols-outlined text-[20px]">account_circle</span>
+          <span className="material-symbols-outlined text-[20px]" aria-hidden="true">account_circle</span>
         </button>
       </div>
     </motion.header>
