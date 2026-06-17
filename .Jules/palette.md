@@ -1,0 +1,3 @@
+## 2024-05-18 - Tooltips and ARIA-hidden icons for TopBar
+**Learning:** Icon-only buttons in the TopBar lacked native hover tooltips for visual users (`title` attribute) and explicit screen reader hidden attributes for the inner `span` containing material symbols, leading to suboptimal experiences for both accessibility and standard interaction. Focus states were also missing.
+**Action:** Always add `title` and `aria-label` to icon-only buttons, apply `aria-hidden="true"` to inner icon elements like material symbols, and ensure `focus-visible` classes are present for keyboard navigation support.
