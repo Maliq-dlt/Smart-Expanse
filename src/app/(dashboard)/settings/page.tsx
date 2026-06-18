@@ -255,15 +255,21 @@ export default function SettingsPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
-            <button className="flex items-center gap-3 p-4 rounded-xl bg-[var(--color-surface-low)] hover:bg-[var(--color-surface-container)] transition-colors text-left border border-transparent hover:border-[var(--color-surface-variant)]">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">download</span>
+            <button
+              className="flex items-center gap-3 p-4 rounded-xl bg-[var(--color-surface-low)] hover:bg-[var(--color-surface-container)] transition-colors text-left border border-transparent hover:border-[var(--color-surface-variant)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none"
+              aria-label="Export Data to CSV"
+            >
+              <span className="material-symbols-outlined text-[var(--color-primary)]" aria-hidden="true">download</span>
               <div>
                 <p className="font-medium text-[var(--color-on-surface)]">Export Data</p>
                 <p className="text-xs text-[var(--color-outline)]">Download data CSV/Excel</p>
               </div>
             </button>
-            <button className="flex items-center gap-3 p-4 rounded-xl bg-[var(--color-surface-low)] hover:bg-[var(--color-surface-container)] transition-colors text-left border border-transparent hover:border-[var(--color-surface-variant)]">
-              <span className="material-symbols-outlined text-[var(--color-primary)]">upload</span>
+            <button
+              className="flex items-center gap-3 p-4 rounded-xl bg-[var(--color-surface-low)] hover:bg-[var(--color-surface-container)] transition-colors text-left border border-transparent hover:border-[var(--color-surface-variant)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none"
+              aria-label="Import Data from CSV"
+            >
+              <span className="material-symbols-outlined text-[var(--color-primary)]" aria-hidden="true">upload</span>
               <div>
                 <p className="font-medium text-[var(--color-on-surface)]">Import Data</p>
                 <p className="text-xs text-[var(--color-outline)]">Upload data dari CSV</p>

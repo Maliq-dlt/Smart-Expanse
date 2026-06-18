@@ -225,9 +225,11 @@ export default function GoalsPage() {
                   </div>
                   <button
                     onClick={() => deleteGoal(goal.id)}
-                    className="text-[var(--color-outline)] hover:text-[var(--color-error)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]"
+                    className="text-[var(--color-outline)] hover:text-[var(--color-error)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none"
+                    aria-label={`Delete goal ${goal.name}`}
+                    title="Delete goal"
                   >
-                    <span className="material-symbols-outlined text-xl">delete</span>
+                    <span className="material-symbols-outlined text-xl" aria-hidden="true">delete</span>
                   </button>
                 </div>
 
