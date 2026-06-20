@@ -1,0 +1,3 @@
+## 2024-06-20 - Icon-Only Button Accessibility Triad
+**Learning:** Icon-only buttons (like those in TopBar) require a triad of accessibility features to be fully usable: `aria-label` for screen readers, a matching `title` attribute for native tooltips to aid sighted mouse users, and `focus-visible` styles (`focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none`) for keyboard navigation discoverability. Additionally, the inner visual icon elements must have `aria-hidden="true"` to prevent redundant screen reader announcements.
+**Action:** When adding or reviewing icon-only interactive elements, ensure all three parts of this triad are present, rather than relying solely on `aria-label`.
