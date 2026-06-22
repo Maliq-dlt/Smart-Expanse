@@ -1,0 +1,3 @@
+## 2024-05-27 - Preventing Screen Reader Icon Text Misinterpretation
+**Learning:** Google Material Symbols (implemented via the `material-symbols-outlined` class) render icon text visually as icons, but without `aria-hidden="true"`, screen readers will read the literal text content (e.g., reading "search" or "receipt_long").
+**Action:** When using font-based or ligature icons in this app, explicitly hide the icon element itself from assistive technologies (`aria-hidden="true"`) and manage accessibility context entirely on the parent element using descriptive `aria-label` or `title` attributes.
