@@ -1,0 +1,3 @@
+## 2024-06-24 - Prevent Screen Reader Redundancy for Search Buttons and Icons
+**Learning:** For components that contain visual-only elements alongside text (like a Search button with a magnifying glass icon and a "⌘K" visual shortcut), screen readers will redundantly read both the visual shortcut and the actual button text. Similarly, icon-only buttons rely on `aria-label` for screen reader meaning but can still read out the inner text-based icon font (e.g. "visibility").
+**Action:** Always add `aria-hidden="true"` to visual icons (e.g., `material-symbols-outlined` elements) and visual shortcuts. Ensure icon-only buttons use both `aria-label` (for screen readers) and `title` (for native tooltips), and apply `focus-visible` styles for better keyboard navigation.
