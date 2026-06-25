@@ -1,0 +1,3 @@
+## 2024-06-25 - TopBar Icon Button Accessibility
+**Learning:** Found a pattern in this app where icon-only buttons lacked native title attributes for tooltips, and inner icon elements needed `aria-hidden="true"` to prevent screen readers from reading raw icon names alongside `aria-labels`. Additionally, keyboard navigation lacked clear focus states.
+**Action:** Consistently add `title` (matching `aria-label`), `aria-hidden="true"` to inner icon `<span className="material-symbols-outlined">`, and `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` classes to icon-only buttons.
