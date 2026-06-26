@@ -226,8 +226,10 @@ export default function GoalsPage() {
                   <button
                     onClick={() => deleteGoal(goal.id)}
                     className="text-[var(--color-outline)] hover:text-[var(--color-error)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]"
+                    aria-label="Hapus tujuan"
+                    title="Hapus tujuan"
                   >
-                    <span className="material-symbols-outlined text-xl">delete</span>
+                    <span className="material-symbols-outlined text-xl" aria-hidden="true">delete</span>
                   </button>
                 </div>
 
@@ -322,8 +324,13 @@ export default function GoalsPage() {
                 <div ref={scrollContentRef}>
                 <div className="flex justify-between items-center mb-8">
                   <h2 className="text-2xl font-serif text-[var(--color-on-surface)]">Tambah Tujuan</h2>
-                  <button onClick={() => { setShowAddModal(false); resetForm(); }} className="text-[var(--color-on-surface-variant)] hover:text-[var(--color-on-surface)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]">
-                    <span className="material-symbols-outlined">close</span>
+                  <button
+                    onClick={() => { setShowAddModal(false); resetForm(); }}
+                    className="text-[var(--color-on-surface-variant)] hover:text-[var(--color-on-surface)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]"
+                    aria-label="Tutup modal"
+                    title="Tutup modal"
+                  >
+                    <span className="material-symbols-outlined" aria-hidden="true">close</span>
                   </button>
                 </div>
                 
@@ -426,8 +433,13 @@ export default function GoalsPage() {
                       {goals.find(g => g.id === fundModalGoalId)?.name}
                     </p>
                   </div>
-                  <button onClick={() => setFundModalGoalId(null)} className="text-[var(--color-on-surface-variant)] hover:text-[var(--color-on-surface)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]">
-                    <span className="material-symbols-outlined">close</span>
+                  <button
+                    onClick={() => setFundModalGoalId(null)}
+                    className="text-[var(--color-on-surface-variant)] hover:text-[var(--color-on-surface)] transition-colors p-1 rounded-full hover:bg-[var(--color-surface-container)]"
+                    aria-label="Tutup modal"
+                    title="Tutup modal"
+                  >
+                    <span className="material-symbols-outlined" aria-hidden="true">close</span>
                   </button>
                 </div>
 
