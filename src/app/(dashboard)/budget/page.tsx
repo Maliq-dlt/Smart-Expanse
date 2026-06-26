@@ -289,14 +289,18 @@ export default function BudgetPage() {
                     <button
                       onClick={() => openEdit(cat)}
                       className="text-[var(--color-outline)] hover:text-[var(--color-primary)] p-1 rounded-full hover:bg-[var(--color-surface-container)] transition-colors"
+                      aria-label="Edit kategori"
+                      title="Edit kategori"
                     >
-                      <span className="material-symbols-outlined text-lg">edit</span>
+                      <span className="material-symbols-outlined text-lg" aria-hidden="true">edit</span>
                     </button>
                     <button
                       onClick={() => deleteBudgetCategory(cat.id)}
                       className="text-[var(--color-outline)] hover:text-[var(--color-error)] p-1 rounded-full hover:bg-[var(--color-surface-container)] transition-colors"
+                      aria-label="Hapus kategori"
+                      title="Hapus kategori"
                     >
-                      <span className="material-symbols-outlined text-lg">delete</span>
+                      <span className="material-symbols-outlined text-lg" aria-hidden="true">delete</span>
                     </button>
                   </div>
                 </div>
