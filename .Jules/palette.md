@@ -1,0 +1,3 @@
+## 2024-06-29 - Prevent redundant screen reader readouts for UI hints
+**Learning:** When buttons contain both visible descriptive text (e.g., 'Search') and visual shortcut text (e.g., '⌘K'), or when icon-only buttons include descriptive labels (aria-label/title) alongside visual icons, screen readers may misinterpret or double-read the content, causing confusion (e.g., reading "Search command K").
+**Action:** Always apply `aria-hidden="true"` to visual hint elements (like keyboard shortcuts) and inner icon elements to ensure screen readers only announce the intended `aria-label` or main descriptive text.
