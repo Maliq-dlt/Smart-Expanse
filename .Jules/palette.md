@@ -1,0 +1,3 @@
+## 2024-07-03 - Improved TopBar button accessibility
+**Learning:** Icon-only buttons (like Privacy Mode, Notifications, Profile) in the `TopBar` responsive navigation lack visual tooltips on hover and redundantly announce their icon ligature texts (e.g. "visibility_off") to screen readers in addition to their `aria-label`. They also lacked visible keyboard focus indicators.
+**Action:** Always add `aria-hidden="true"` to inner `<span className="material-symbols-outlined">` elements inside interactive components. Add native `title` attributes matching the `aria-label` for standard hover tooltips. Add `focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] outline-none` to interactive elements for keyboard accessibility.
