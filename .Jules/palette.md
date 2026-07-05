@@ -1,0 +1,3 @@
+## 2026-07-05 - Hiding visual icons and shortcut texts from screen readers, adding titles and focus states to icon-only buttons
+**Learning:** Screen readers might unnecessarily read out visual icon ligatures or shortcut hints (like "⌘K"), causing confusion. Icon-only buttons also require native tooltips (`title`) and clear focus states for keyboard users.
+**Action:** When creating icon-only buttons or buttons with visual text/icons, apply `aria-hidden="true"` to the inner decorative elements, add a `title` attribute matching the `aria-label`, and ensure `focus-visible` styling is present for keyboard accessibility.
