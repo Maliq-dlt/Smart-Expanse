@@ -1,0 +1,3 @@
+## 2026-07-06 - [Preventing redundant screen reader output for visual shortcuts and icons]
+**Learning:** When buttons contain both visible descriptive text and visual shortcut text (like ⌘K) or when using icon-only buttons with material symbols, screen readers often read out the icons or shortcut texts redundantly. Adding `aria-hidden="true"` to inner icons and shortcut texts, along with proper `title` and `focus-visible` states, significantly improves accessibility and keyboard navigation without adding custom CSS.
+**Action:** Always apply `aria-hidden="true"` to visual icons and shortcut texts, and provide `aria-label` + `title` + `focus-visible:ring-2` classes to icon-only buttons.
