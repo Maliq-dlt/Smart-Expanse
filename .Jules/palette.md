@@ -1,0 +1,3 @@
+## 2024-07-07 - Accessible Icon Buttons and Visual Shortcuts
+**Learning:** Screen readers will redundantly read out visual shortcut hints like '⌘K' if they are not explicitly hidden from the accessibility tree. Similarly, inner material icons within buttons should be hidden with `aria-hidden="true"` when an `aria-label` already provides the necessary context.
+**Action:** Always apply `aria-hidden="true"` to visual-only elements (like inner icons or shortcut badges) inside interactive components, and ensure icon-only buttons provide both `aria-label` (for screen readers) and `title` (for visual tooltips).
