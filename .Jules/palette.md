@@ -1,0 +1,3 @@
+## 2024-07-24 - Enhance icon-only buttons with titles and hide decorative elements
+**Learning:** Icon-only buttons often need `title` attributes along with `aria-label` so that users get visual tooltips. Also, redundant visual elements inside buttons (like decorative search icons or shortcut texts like `⌘K`) need `aria-hidden="true"` so that screen readers don't announce them redundantly, keeping the navigation clean. Lastly, native `focus-visible` styles are critical for keyboard navigation accessibility.
+**Action:** When creating icon-only buttons, always apply both `aria-label` and `title`, apply `aria-hidden="true"` to inner decorative elements, and add clear `focus-visible` styles like `focus-visible:ring-2`.
